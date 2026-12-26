@@ -1,16 +1,17 @@
 # E-Commerce Sales Analytics & Business Intelligence Dashboard
 
-A data analytics and business intelligence project that transforms messy e-commerce sales data into meaningful business insights through data cleaning, exploratory data analysis, KPI reporting, and an interactive Streamlit dashboard.
+An end-to-end Data Science and Business Intelligence project that transforms raw e-commerce sales data into meaningful business insights through data cleaning, exploratory data analysis, KPI reporting, and an interactive Streamlit dashboard.
 
 ## Project Overview
 
 This project analyzes an e-commerce sales dataset containing customer, product, order, payment, and transaction information.
 
-The workflow includes:
+The project workflow includes:
+
 - Data quality assessment and cleaning
 - Missing value and invalid data handling
 - Duplicate order investigation
-- Exploratory data analysis (EDA)
+- Exploratory Data Analysis (EDA)
 - Business KPI calculation
 - Monthly delivered revenue analysis
 - Interactive dashboard development
@@ -18,7 +19,7 @@ The workflow includes:
 
 ## Business Dashboard
 
-The Streamlit dashboard allows users to explore sales performance using interactive filters and visualizations.
+The interactive Streamlit dashboard helps users explore sales performance through business KPIs, charts, filters, and detailed order records.
 
 ### Key Performance Indicators
 
@@ -30,7 +31,21 @@ The Streamlit dashboard allows users to explore sales performance using interact
 | Known Delivered Revenue | ₹13,006.70 |
 | Delivered Orders with Known Revenue | 9 of 11 |
 
-**Revenue note:** Known delivered revenue includes recorded totals from delivered orders only. Two delivered orders have missing revenue values, so the displayed amount is not a complete revenue estimate.
+**Revenue note:** Known delivered revenue includes recorded totals from delivered orders only. Two delivered orders have missing revenue values, so ₹13,006.70 is not a complete revenue estimate.
+
+### Dashboard Screenshots
+
+**Main Dashboard**
+
+![Main Dashboard](screenshots/dashboard.png)
+
+**Dashboard Charts**
+
+![Dashboard Charts](screenshots/dashboard2.png)
+
+**Detailed Order Records**
+
+![Dashboard Records](screenshots/dashboard3.png)
 
 ### Dashboard Features
 
@@ -59,7 +74,7 @@ The Streamlit dashboard allows users to explore sales performance using interact
 ## Project Structure
 
 ```text
-Data-Science-Week1/
+E-Commerce-Sales-Analytics/
 │
 ├── app.py
 ├── README.md
@@ -89,8 +104,8 @@ Data-Science-Week1/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Data-Science-Week1
+git clone https://github.com/bhaktidnyandevpawar/E-Commerce-Sales-Analytics.git
+cd E-Commerce-Sales-Analytics
 ```
 
 ### 2. Create a virtual environment
@@ -103,8 +118,8 @@ python -m venv venv
 
 Windows PowerShell:
 
-```bash
-venv\Scripts\Activate
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install dependencies
@@ -123,9 +138,9 @@ The dashboard will open in your web browser.
 
 ## Data Source
 
-Dataset: Messy E-Commerce Sales Data
+**Dataset:** Messy E-Commerce Sales Data
 
-Source: Kaggle
+**Source:** Kaggle
 
 https://www.kaggle.com/datasets/kandeeldev/messy-ecommerce-sales-data
 
@@ -142,11 +157,17 @@ https://www.kaggle.com/datasets/kandeeldev/messy-ecommerce-sales-data
 
 ## Important Business Considerations
 
-- Revenue analysis focuses on delivered orders.
+- Revenue analysis focuses on delivered orders for delivery-related business insights.
 - Missing revenue values are not automatically replaced with zero.
-- Suspicious transaction totals are retained and documented when the original discount or transaction details cannot be verified.
-- Dashboard metrics respond to the selected filters.
+- Suspicious transaction totals are retained and documented when original discount or transaction details cannot be verified.
+- Dashboard metrics respond to selected filters.
 - Results represent the supplied dataset and should not be interpreted as the performance of the entire e-commerce market.
+
+## Project Report
+
+The complete project report includes data cleaning, KPI analysis, business insights, visualizations, recommendations, and limitations.
+
+[View Final Project Report](reports/final_report.pdf)
 
 ## Author
 
@@ -154,4 +175,4 @@ https://www.kaggle.com/datasets/kandeeldev/messy-ecommerce-sales-data
 
 Computer Engineering Student | Python | Data Science | Business Intelligence
 
-GitHub: BhaktiDnyandevPawar
+GitHub: https://github.com/bhaktidnyandevpawar
