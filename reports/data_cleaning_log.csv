@@ -1,0 +1,18 @@
+Issue_ID,Issue_Type,Record_ID,Order_ID,Original_Value,Action_Taken,Reason,Status
+1,Duplicate Order,,ORD-56651,111.36 / 77.952,Kept record with Total 111.36; removed repeated row,Same customer product date quantity and price; retained the mathematically consistent total,Resolved
+2,Duplicate Order,,ORD-69018,2258.41 / 3226.30,Kept record with Total 3226.30; removed repeated row,Same customer product date quantity and price; retained the mathematically consistent total,Resolved
+3,Category Standardization,,,Inconsistent category labels,Standardized category spelling and capitalization,Used consistent product-category assignments after reviewing product names,Resolved
+4,Incorrect Total,,,Five original records had totals equal to 70% of Quantity x Price,Two duplicate records were removed during duplicate resolution; three remaining records were retained and flagged,No discount information was available to confirm whether the 30% reduction was intentional; totals were not changed without evidence,Reviewed - partially resolved
+5,Price Validation,117,ORD-72751,10000,Retained the positive price of 10000; marked invalid quantity and dependent total as missing,The price itself is positive; the negative quantity is the confirmed invalid value,Reviewed - price retained
+6,Missing Category,133,,Blank,Filled with Books,Other records for Biography consistently use Books,Resolved
+7,Missing Category,136,,Blank,Filled with Electronics,Other records for Headphones consistently use Electronics,Resolved
+8,Missing Category,180,,Blank,Filled with Electronics,Other records for Laptop consistently use Electronics,Resolved
+9,Missing Category,181,,Blank,Filled with Electronics,Other records for Smartphone consistently use Electronics,Resolved
+10,Missing Category,182,,Blank,Filled with Clothing,Other records for Shoes consistently use Clothing,Resolved
+11,Missing Category,184,,Blank,Filled with Clothing,Other records for Jeans consistently use Clothing,Resolved
+12,Missing Category,193,,Blank,Filled with Sports,Basketball consistently belongs to Sports,Resolved
+13,Missing Category,198,,Blank,Filled with Home,Vacuum consistently belongs to Home,Resolved
+14,Invalid Quantity,117,ORD-72751,-2,Converted Quantity and dependent Total to missing; retained Price 10000,Negative quantity is invalid; no evidence confirms that the price is incorrect.,Resolved
+15,Invalid Quantity,134,ORD-16585,-5,Converted Quantity and dependent Total to missing,Negative quantity is invalid; retained the positive price.,Resolved
+16,Invalid Price,137,ORD-91254,-100,Converted Price and dependent Total to missing,Negative price is invalid; retained the positive quantity.,Resolved
+17,Missing and Unrecoverable Values,"101,106,110,116,117,120,124,130,134,137,156,164,167,183,192,193,196",,"Missing or invalid dates, quantities, prices and totals",Kept unrecoverable values as NaN,No reliable source was available to recover the original transaction values; avoided unsupported imputation.,Reviewed - retained as missing
