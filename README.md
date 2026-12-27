@@ -49,9 +49,11 @@ The following missing values remained in the final cleaned dataset:
 | Quantity | 8 | 8% |
 | Price | 8 | 8% |
 | Total | 17 | 17% |
-| **Total** | **34** | **3.4%** |
+| **Total** | **34** | **3.09%** |
 
-*Percentages in individual rows are calculated against 100 records. The overall percentage is calculated against 1,100 cells (100 records × 11 columns).*
+*Percentages in individual rows are calculated against 100 records. The overall percentage is calculated against 1,100 cells (100 records × 11 columns).
+
+
 
 ### Final Data Quality Verification
 
